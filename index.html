@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Milena Soares</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Menu de navegação fixo por âncoras -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Milena Soares</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portifolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="btn-tema" class="btn-tema">Alternar Tema</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção 1: Sobre Mim -->
+        <section id="sobre" class="secao">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonada por tecnologia e desenvolvimento backend. Tenho dedicado meus estudos à lógica de programação, resolução de problemas e criação de soluções web funcionais e acessíveis.</p>
+        </section>
+
+        <!-- Seção 2: Formação -->
+        <section id="formacao" class="secao">
+            <h2>Formação</h2>
+            <ul class="lista-formacao">
+                <li><strong>Análise e Desenvolvimento de Sistemas</strong> - Uninter (Em andamento)</li>
+                <li><strong>Linguagens e Tecnologias:</strong> Java, Python, HTML5, CSS3, JavaScript e Git/GitHub.</li>
+                <li><strong>Idiomas:</strong> Português (Nativo).</li>
+            </ul>
+        </section>
+
+        <!-- Seção 3: Portfólio -->
+        <section id="portifolio" class="secao">
+            <h2>Portfólio</h2>
+            <div class="grid-portifolio">
+                <article class="card">
+                    <h3>Repositório Acadêmico ADS</h3>
+                    <p>Coleção de exercícios, projetos práticos e códigos desenvolvidos durante o curso de Análise e Desenvolvimento de Sistemas.</p>
+                    <a href="https://github.com" target="_blank">Ver no GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção 4: Contato -->
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+            <form id="form-contato" novalidate>
+                <div class="campo">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@dominio.com">
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar mensagem</button>
+            </form>
+            <div id="mensagem-status" class="status-oculto"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Milena Soares - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
